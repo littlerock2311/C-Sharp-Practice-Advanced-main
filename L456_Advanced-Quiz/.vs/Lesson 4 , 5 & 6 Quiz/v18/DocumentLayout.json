@@ -1,0 +1,51 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\khanh\\Downloads\\C-Sharp-Practice-Advanced-main\\L456_Advanced-Quiz\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{42690339-D2C6-4328-9C33-426BE8438268}|Lesson 4 , 5 \u0026 6 Quiz\\Lesson 4 , 5 \u0026 6 Quiz.csproj|c:\\users\\khanh\\downloads\\c-sharp-practice-advanced-main\\l456_advanced-quiz\\lesson 4 , 5 \u0026 6 quiz\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42690339-D2C6-4328-9C33-426BE8438268}|Lesson 4 , 5 \u0026 6 Quiz\\Lesson 4 , 5 \u0026 6 Quiz.csproj|solutionrelative:lesson 4 , 5 \u0026 6 quiz\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\khanh\\Downloads\\C-Sharp-Practice-Advanced-main\\L456_Advanced-Quiz\\Lesson 4 , 5 \u0026 6 Quiz\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson 4 , 5 \u0026 6 Quiz\\Program.cs",
+              "ToolTip": "C:\\Users\\khanh\\Downloads\\C-Sharp-Practice-Advanced-main\\L456_Advanced-Quiz\\Lesson 4 , 5 \u0026 6 Quiz\\Program.cs",
+              "RelativeToolTip": "Lesson 4 , 5 \u0026 6 Quiz\\Program.cs",
+              "ViewState": "AgIAABwBAAAAAAAAAAAcwCoBAACVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T02:34:05.453Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1047,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

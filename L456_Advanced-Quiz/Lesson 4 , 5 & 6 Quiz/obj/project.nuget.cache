@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "6AAk+PgpNfU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\khanh\\Downloads\\C-Sharp-Practice-Advanced-main\\L456_Advanced-Quiz\\Lesson 4 , 5 & 6 Quiz\\Lesson 4 , 5 & 6 Quiz.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\khanh\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.25\\microsoft.windowsdesktop.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\khanh\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.25\\microsoft.netcore.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\khanh\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.25\\microsoft.aspnetcore.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\khanh\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.25\\microsoft.netcore.app.host.win-x64.8.0.25.nupkg.sha512"
+  ],
+  "logs": []
+}
